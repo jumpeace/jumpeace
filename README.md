@@ -2,5 +2,5 @@
 
 Web Developer / AI Laboratory
 
-- [Portfolio Site](https://jumpei-kawahara.pages.dev)
+- [Portfolio Site](https://jumpeace.pages.dev)
 - [English CV](english.md)
