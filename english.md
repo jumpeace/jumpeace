@@ -12,18 +12,30 @@ Specializing mainly **Web App Development** and **Multi-Agent Pathfinding with R
 - Department: Electronics and Information Engineering
 
 ## WORK EXPERIENCE　
+### Two-Month Internship at an IT Startup in Germany (July 2026 - August 2026)
+Joined an English-speaking development team at a German IT startup.
+- Fixed bugs in the company's service.
+- Led the main project of migrating the legacy PDF manuals to a web-based documentation site using Docusaurus.
+- Built the site to support 26 languages (i18n) while keeping the ability to export to PDF.
+
 ### Collaborative Research Project (July 2024 - present)
 Optimizing robot logistics in a warehouse where robots and workers coexist.
-- Depeloping a route optimization algorithm using a multi-agent system.
+- Developing a route optimization algorithm using a multi-agent system.
+- Applied model-based reinforcement learning (DreamerV3) to the problem and presented the results at JSAI 2026.
 - Note: Due to a non-disclosure agreement, I cannot disclose specific project details.
 
+## ACADEMIC CONFERENCES
+### The 40th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI 2026) (June 2026)
+- Presented research on optimizing robot transport routes in a warehouse where robots and workers coexist, using model-based reinforcement learning (DreamerV3).
+- https://pub.confit.atlas.jp/ja/event/jsai2026/presentation/4D1-OS-1-04
+
 ## PROJECTS / DEVELOPMENT　
-### Rakuten Commerce & Marketing Company - Application Engineer Workshop (August 26 - 29, 2025)
-articipated in the Summer Camp for New Prototype Development, collaborating with a team from brainstorming to development.
+### Rakuten Commerce & Marketing Company - Application Engineer Workshop (September 2025, 5 days)
+Participated in the Summer Camp for New Prototype Development, collaborating with a team from brainstorming to development.
 - Contributed significantly to the team's output by handling front-end development using Next.js.
 - Note: Due to a non-disclosure agreement, I cannot disclose specific project details.
 
-### Accenture Japan Ltd. - Solution Engineer Workshop  (August 26 - 29, 2025)
+### Accenture Japan Ltd. - Solution Engineer Workshop (August 26 - 29, 2025)
 Joined the "Wakontisaijuku" Engineer Program, collaborating with a team from requirements definition to development.
 - Contributed significantly to the team's results by applying my logical thinking and software development skills.
 - Note: Due to a non-disclosure agreement, I cannot disclose specific project details.
@@ -56,16 +68,18 @@ React / Next.js / Django / Sinatra
 ### Database / Infra
 Firebase / MySQL / SQLite
 ### Artificial Intelligence	
-Multi-Agent Pathfinding / Reinforcement Learning
+Multi-Agent Pathfinding / Reinforcement Learning / Model-Based Reinforcement Learning (DreamerV3)
+### Others
+Docusaurus / i18n
 
 ## INTERNATIONAL EXPERIENCE / QUALIFICATION 　　　　　　　 　　　　　　　　　　　
 - 2-week cultural exchange program in University of Indonesia (February 2024)
 - TOEIC Listening & Reading Test 845 (December 2023)
 
 ## VOLUNTEERS
-### IAESTE JAPAN Tokyo Local Student Committee (May 2023 - present)
+### IAESTE JAPAN Tokyo Local Student Committee (May 2023 - July 2025)
 University student volunteers supporting IAESTE JAPAN 
-- Led a department focused on recruiting new members, building a cohesive community through various events
+- Led the general affairs department in charge of recruiting, increasing new members from 40 to 70.
 - Supported IAESTE interns from overseas to get settled in Japan.
 - Organized information sessions to advertise IAESTE internship to university students in Japan.
 
