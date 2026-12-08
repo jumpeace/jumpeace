@@ -73,6 +73,7 @@ Multi-Agent Pathfinding / Reinforcement Learning / Model-Based Reinforcement Lea
 Docusaurus / i18n
 
 ## INTERNATIONAL EXPERIENCE / QUALIFICATION 　　　　　　　 　　　　　　　　　　　
+- 2-month internship at an IT startup in Germany, working in an English-speaking team (July - August 2026)
 - 2-week cultural exchange program in University of Indonesia (February 2024)
 - TOEIC Listening & Reading Test 845 (December 2023)
 
